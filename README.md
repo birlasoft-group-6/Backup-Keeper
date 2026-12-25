@@ -108,5 +108,4 @@ EOF
 chmod +x ~/scripts/verify_report.py
 python3 ~/scripts/verify_report.py
 
-.
 
